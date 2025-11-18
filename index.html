@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Baby Firsts Tracker</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Baby Parkers Firsts</h1>
+    </header>
+
+    <section class="carousel-wrapper">
+      <button id="prevBtn" class="nav" aria-label="Previous">‹</button>
+      <div id="carousel" class="carousel" aria-live="polite"></div>
+      <button id="nextBtn" class="nav" aria-label="Next">›</button>
+    </section>
+
+    <div id="empty" class="empty">No firsts yet — entries are loaded from `data/firsts.json`.</div>
+  </main>
+
+  <div id="snackbar" class="snackbar" aria-hidden="true"></div>
+
+  <dialog id="formDialog" class="dialog" aria-hidden="true">
+    <!-- Form will be loaded dynamically from templates/form.html -->
+  </dialog>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

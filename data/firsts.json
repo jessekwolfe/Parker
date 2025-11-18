@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "title": "First Smile",
+    "date": "2025-10-11",
+    "description": "Photo cannot contain smile!",
+    "photo": "assets/first_smile.png"
+  },
+  {
+    "id": 2,
+    "title": "First Steps",
+    "date": "2025-11-12",
+    "description": "Took first wobbly steps across the living room.",
+    "photo": "assets/first_step.png"
+  },
+  {
+    "id": 3,
+    "title": "First Bath",
+    "date": "2025-12-13",
+    "description": "scrubba dub dub",
+    "photo": "assets/first_bath.png"
+  },
+  {
+    "id": 4,
+    "title": "First rollover",
+    "date": "2026-01-02",
+    "description": "Just keep rollin', rollin', rollin'",
+    "photo": "assets/first_rollover.png"
+  },
+  {
+    "id": 5,
+    "title": "First Haircut",
+    "date": "2026-03-04",
+    "description": "Dad-straction!",
+    "photo": "assets/first_haircut.png"
+  },
+  {
+    "id": 6,
+    "title": "First swim",
+    "date": "2026-05-06",
+    "description": "Just keep swimming!",
+    "photo": "assets/first_swim.png"
+  },
+  {
+    "id": 7,
+    "title": "First crawl",
+    "date": "2026-07-08",
+    "description": "Just can't wait to be on the move again",
+    "photo": "assets/first_crawl.png"
+  },
+  {
+    "id": 8,
+    "title": "First Birthday",
+    "date": "2026-10-11",
+    "description": "Watch for spit!",
+    "photo": "assets/first_birthday.png"
+  },
+  {
+    "id": 9,
+    "title": "First Laugh",
+    "date": "2026-11-12",
+    "description": "I told a joke. I thought it was funny",
+    "photo": "assets/first_laugh.png"
+  },
+  {
+    "id": 10,
+    "title": "First Yellow Submarine",
+    "date": "2027-01-02",
+    "description": "We all live on a yellow submarine. So get off mine",
+    "photo": "assets/first_sub.png"
+  },
+  {
+    "id": 11,
+    "title": "First Space",
+    "date": "2027-03-04",
+    "description": "Onto my next frontier",
+    "photo": "assets/first_space.png"
+  }
+]
